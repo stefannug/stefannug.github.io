@@ -27,12 +27,11 @@ title: "About Me"
 
 <div class="publication">
   <div class="publication-title">
-    <a href="https://arxiv.org/abs/2607.15723">Paraconsistent Dominated Convergence</a>
+    <a href="https://arxiv.org/abs/2607.15723">Standard-Part Transfer for the Levi-Civita L-Integral: Compatibility and the Failure of Internal Dominated Convergence </a>
   </div> 
   <div class="publication-authors">Anggha Nugraha</div>
   <div class="publication-venue">
-    Submitted to <em>The Australasian Journal of Logic</em>. arXiv:2607.15723 [math.LO], 2026.
-    <!-- <br><small style="color: #666;">*Note: This is an updated, comprehensive version that expands upon and supersedes the 2020 preprint (arXiv:2009.11424) and PhD thesis.*</small> -->
+    Submitted to <em>Journal of Logic and Analysis</em>. arXiv:2607.15723 [math.LO], 2026.
   </div>
 </div>
 
@@ -47,13 +46,13 @@ title: "About Me"
   </div>
 </div>
 
-<div class="publication">
+<!-- <div class="publication">
   <div class="publication-title">
-    <a href="https://arxiv.org/abs/2602.16335">Inductive Satisfiability Certification for Universal Quantifiers and Uninterpreted Function Symbols</a>
+    <a href="https://arxiv.org/abs/2602.16335"></a>
   </div>
-  <div class="publication-authors">Stefan Ratschan, Anggha Nugraha, Mikoláš Janota, Marek Dančo</div>
+  <div class="publication-authors"></div>
   <div class="publication-venue">arXiv:2602.16335 [cs.LO], 2026.</div>
-</div>
+</div> -->
 
 <div class="publication">
   <div class="publication-title">
@@ -75,6 +74,14 @@ title: "About Me"
 </div>
 
 ### Conference Proceedings
+
+<div class="publication">
+  <div class="publication-title">
+    <a href="https://ieeexplore.ieee.org/document/6808816">Inductive Satisfiability Certification for Universal Quantifiers and Uninterpreted Function Symbols</a>
+  </div>
+  <div class="publication-authors"> Marek Dančo, Mikoláš Janota, Anggha Nugraha, Stefan Ratschan</div>
+  <div class="publication-venue">Proceedings of the 33rd International Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS 2027), To appear.</div>
+</div>
 
 <div class="publication">
   <div class="publication-title">
